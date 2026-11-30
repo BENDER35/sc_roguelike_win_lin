@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+8d143b47f77419ba418693731177dec0e159e44d28e012f58055336ebdcd8a74  sc_roguelike_win_lin_v1.0.0.zip
+a45212c96b46ee3cd55827ef858f05456bd5715b65bc6de0733dd470030753f2  install_roguelike.ps1
